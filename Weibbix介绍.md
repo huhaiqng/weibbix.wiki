@@ -1,0 +1,1 @@
+![](https://github.com/huhaiqng/weibbix/blob/master/static/img/01.png)
